@@ -1,0 +1,3318 @@
+﻿<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Starting a Rice Export Business from India: A Complete Guide for Young Founders</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'sage': '#9CAF88',
+                        'cream': '#F7F3E9',
+                        'charcoal': '#2D2D2D',
+                        'warm-gray': '#8B8680',
+                        'accent': '#B8860B',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        .toc-sidebar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 280px;
+            background: linear-gradient(135deg, #F7F3E9 0%, #f4f0e6 100%);
+            border-right: 1px solid #e5e1d7;
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+        }
+        
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .bento-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .citation-link {
+            color: #B8860B;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted #B8860B;
+            transition: all 0.3s ease;
+        }
+        
+        .citation-link:hover {
+            color: #D4AF37;
+            border-bottom: 1px solid #D4AF37;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #9CAF88, transparent);
+            margin: 3rem 0;
+        }
+        
+        .process-timeline {
+            background: linear-gradient(135deg, #F7F3E9 0%, #f4f0e6 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-sidebar {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .toc-sidebar.open {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
+            
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+
+
+        /* New Mermaid container styles */
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+
+
+        /* Mermaid theme customization for better contrast */
+        .mermaid .node rect,
+        .mermaid .node circle,
+        .mermaid .node ellipse,
+        .mermaid .node polygon {
+            stroke: #2D2D2D !important;
+            stroke-width: 2px !important;
+        }
+        
+        .mermaid .node .label {
+            color: #2D2D2D !important;
+            font-weight: 500 !important;
+            font-size: 14px !important;
+        }
+        
+        .mermaid .edgePath .path {
+            stroke: #9CAF88 !important;
+            stroke-width: 2px !important;
+        }
+        
+        .mermaid .edgeLabel {
+            background-color: #F7F3E9 !important;
+            color: #2D2D2D !important;
+            font-weight: 500 !important;
+        }
+        
+        /* Timeline specific styling */
+        .mermaid .section {
+            fill: #9CAF88 !important;
+            opacity: 0.2 !important;
+        }
+        
+        .mermaid .section-title {
+            fill: #2D2D2D !important;
+            font-weight: 600 !important;
+        }
+        
+        .mermaid .task {
+            stroke: #9CAF88 !important;
+            stroke-width: 2px !important;
+        }
+        
+        .mermaid .task-text {
+            fill: #2D2D2D !important;
+            font-weight: 500 !important;
+        }
+
+
+        /* Responsive adjustments for Mermaid controls */
+        @media (max-width: 1024px) {
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+    </style>
+  </head>
+
+
+  <body class="bg-cream font-sans text-charcoal overflow-x-hidden">
+    <!-- Table of Contents Sidebar -->
+    <nav class="toc-sidebar">
+      <div class="mb-8">
+        <h2 class="font-serif text-xl font-bold text-charcoal mb-4">Course Navigation</h2>
+        <div class="w-12 h-0.5 bg-accent mb-6"></div>
+      </div>
+
+
+      <ul class="space-y-2 text-sm">
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#overview">1. Course Overview</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#legal-setup">2. Legal Setup</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#documentation">3. Export Documentation</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#taxation">4. Taxation &amp; Refunds</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#packaging">5. Packaging &amp; Labeling</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#freight">6. Freight &amp; Logistics</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#incoterms">7. Incoterms</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#trade-finance">8. Trade Finance</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#pricing">9. Pricing &amp; Costing</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#compliance">10. Export Compliance</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#buyers">11. Buyer Identification</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#marketing">12. Marketing Execution</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#workflow">13. Logistics Workflow</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#financial">14. Financial Planning</a>
+        </li>
+        <li>
+          <a class="block py-2 px-3 rounded-lg hover:bg-sage hover:bg-opacity-20 transition-colors" href="#resources">15. Learning Resources</a>
+        </li>
+      </ul>
+
+
+      <div class="mt-12 pt-6 border-t border-warm-gray border-opacity-30">
+        <p class="text-xs text-warm-gray">A comprehensive guide for young entrepreneurs starting their export journey from India to Saudi Arabia.</p>
+      </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Hero Section -->
+      <section class="bg-gradient-to-br from-cream via-white to-sage bg-opacity-50 py-16 px-4 sm:px-8">
+        <div class="max-w-6xl mx-auto">
+          <div class="hero-grid">
+            <div class="space-y-6">
+              <div class="inline-block px-4 py-2 bg-accent bg-opacity-20 rounded-full text-sm font-medium text-accent">
+                <i class="fas fa-seedling mr-2"></i>Agricultural Export Mastery
+              </div>
+
+
+              <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight">
+                Starting a Rice Export Business from India
+                <span class="italic text-warm-gray block mt-2">A Complete Guide for Young Founders</span>
+              </h1>
+
+
+              <p class="text-lg sm:text-xl text-warm-gray leading-relaxed max-w-2xl">
+                Navigate the complexities of international trade with confidence. From legal setup to first shipment,
+                master every step of exporting rice to Saudi Arabia with a ₹15 lakh budget.
+              </p>
+
+
+              <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                <div class="bento-card">
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-users text-accent text-xl"></i>
+                    <div>
+                      <div class="font-semibold">Ages 17 &amp; 19</div>
+                      <div class="text-sm text-warm-gray">Young entrepreneurs</div>
+                    </div>
+                  </div>
+                </div>
+
+
+                <div class="bento-card">
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-coins text-accent text-xl"></i>
+                    <div>
+                      <div class="font-semibold">₹15 Lakh</div>
+                      <div class="text-sm text-warm-gray">Maximum budget</div>
+                    </div>
+                  </div>
+                </div>
+
+
+                <div class="bento-card">
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-calendar text-accent text-xl"></i>
+                    <div>
+                      <div class="font-semibold">3-6 Months</div>
+                      <div class="text-sm text-warm-gray">To first shipment</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <img alt="Rice export operations in India" class="rounded-2xl shadow-2xl w-full h-96 object-cover" src="https://kimi-web-img.moonshot.cn/imagegen/20260223/02177185246406006a9ddacc34765855f5d3132a5b7606a671b39_0.jpeg" size="large" aspect="wide" style="photo" query="rice export India" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent opacity-40 rounded-2xl"></div>
+              <div class="absolute bottom-6 left-6 text-white">
+                <div class="text-sm font-medium">From India to Saudi Arabia</div>
+                <div class="text-xs opacity-90">Building agricultural export excellence</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Core Principles Section -->
+      <section class="py-16 px-4 sm:px-8 bg-white">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-12">
+            <h2 class="font-serif text-3xl font-bold text-charcoal mb-4">Foundational Success Principles</h2>
+            <div class="w-24 h-0.5 bg-accent mx-auto"></div>
+          </div>
+
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-sage bg-opacity-10 rounded-xl p-6">
+              <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                  <i class="fas fa-lightbulb text-white"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-lg mb-2">Start with Non-Basmati Varieties</h3>
+                  <p class="text-warm-gray">Focus on Sona Masoori or IR-64 initially to reduce working capital requirements and learn the export process with lower risk.</p>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-sage bg-opacity-10 rounded-xl p-6">
+              <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                  <i class="fas fa-file-contract text-white"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-lg mb-2">Prioritize FOB Terms</h3>
+                  <p class="text-warm-gray">Use Free On Board terms to minimize seller risk while maintaining competitive positioning in the Saudi market.</p>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-sage bg-opacity-10 rounded-xl p-6">
+              <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                  <i class="fas fa-shield-alt text-white"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-lg mb-2">Secure Payment Terms</h3>
+                  <p class="text-warm-gray">Combine advance payments with letters of credit for risk mitigation, especially for initial shipments.</p>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-sage bg-opacity-10 rounded-xl p-6">
+              <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                  <i class="fas fa-chart-line text-white"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-lg mb-2">Plan for 12-18 Months</h3>
+                  <p class="text-warm-gray">Expect sustainable profitability after 6-8 successful shipments with consistent buyer relationships.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Main Content Sections -->
+      <div class="max-w-4xl mx-auto px-4 sm:px-8 py-12">
+
+
+        <!-- Section 1: Course Overview -->
+        <section class="mb-16" id="overview">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">1. Course Overview &amp; Foundational Principles</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-4">Target Audience: Young Founders (Ages 17 &amp; 19)</h3>
+            <p class="text-warm-gray leading-relaxed mb-6">
+              Starting an export business at ages 17 and 19 presents unique structural challenges. <strong>In India, the legal age to independently enter into binding contracts is 18 years</strong>, which means the 17-year-old founder cannot legally sign registration documents, open bank accounts, or execute commercial agreements without guardian involvement.
+            </p>
+
+
+            <div class="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg">
+              <div class="flex items-start">
+                <i class="fas fa-exclamation-triangle text-amber-400 mt-1 mr-3"></i>
+                <div>
+                  <h4 class="font-semibold text-amber-800">Legal Consideration</h4>
+                  <p class="text-amber-700">The 19-year-old founder must serve as the primary legal entity for all registrations, with the younger partner&#39;s involvement formalized through a notarized partnership deed.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6">
+              <h4 class="font-semibold text-lg text-indigo-800 mb-3">Youth Advantages</h4>
+              <ul class="space-y-2 text-indigo-700">
+                <li class="flex items-start"><i class="fas fa-check-circle mt-1 mr-2 text-sm"></i>Digital nativity and platform comfort</li>
+                <li class="flex items-start"><i class="fas fa-check-circle mt-1 mr-2 text-sm"></i>Longer career horizons for relationship building</li>
+                <li class="flex items-start"><i class="fas fa-check-circle mt-1 mr-2 text-sm"></i>Adaptability and learning velocity</li>
+                <li class="flex items-start"><i class="fas fa-check-circle mt-1 mr-2 text-sm"></i>Energy for intensive operational phases</li>
+              </ul>
+            </div>
+
+
+            <div class="bg-gradient-to-br from-orange-50 to-red-50 rounded-xl p-6">
+              <h4 class="font-semibold text-lg text-red-800 mb-3">Credibility Challenges</h4>
+              <ul class="space-y-2 text-red-700">
+                <li class="flex items-start"><i class="fas fa-exclamation-circle mt-1 mr-2 text-sm"></i>Buyer skepticism about experience depth</li>
+                <li class="flex items-start"><i class="fas fa-exclamation-circle mt-1 mr-2 text-sm"></i>Bank hesitation for credit facilities</li>
+                <li class="flex items-start"><i class="fas fa-exclamation-circle mt-1 mr-2 text-sm"></i>Supplier relationship establishment</li>
+                <li class="flex items-start"><i class="fas fa-exclamation-circle mt-1 mr-2 text-sm"></i>Extended payment cycle pressure</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Section 2: Legal Setup -->
+        <section class="mb-16" id="legal-setup">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">2. Legal Setup and Business Registration</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Essential Registrations Timeline</h3>
+
+
+            <div class="mermaid-container">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="放大">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="缩小">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="重置">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              <div class="mermaid">
+                timeline
+                title Registration Process Timeline (Weeks 1-4)
+
+
+                Week 1 : &#34;IEC Application&#34;
+                : &#34;Bank Account Setup&#34;
+                : &#34;GST Registration&#34;
+
+
+                Week 2 : &#34;MSME Udyam Registration&#34;
+                : &#34;APEDA Registration&#34;
+
+
+                Week 3 : &#34;FSSAI License&#34;
+                : &#34;AD Code Registration&#34;
+
+
+                Week 4 : &#34;Port Registration&#34;
+                : &#34;EDPMS Setup&#34;
+                : &#34;Final Documentation Review&#34;
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-id-card text-blue-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">Importer-Exporter Code (IEC)</h4>
+              <ul class="text-sm text-warm-gray space-y-2">
+                <li>• DGFT online application</li>
+                <li>• ₹500 government fee</li>
+                <li>• 2-5 working days processing</li>
+                <li>• Lifetime validity</li>
+              </ul>
+              <div class="mt-4 text-xs text-warm-gray">
+                <strong>Required:</strong> PAN card, bank proof, photograph
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-receipt text-green-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">GST Registration</h4>
+              <ul class="text-sm text-warm-gray space-y-2">
+                <li>• Mandatory for all exporters</li>
+                <li>• Zero-rated supply benefits</li>
+                <li>• LUT filing for tax-free exports</li>
+                <li>• Monthly return compliance</li>
+              </ul>
+              <div class="mt-4 text-xs text-warm-gray">
+                <strong>HSN Codes:</strong> 1006 (Rice), 1001 (Wheat)
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-seedling text-purple-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">APEDA Registration</h4>
+              <ul class="text-sm text-warm-gray space-y-2">
+                <li>• Mandatory for rice exports</li>
+                <li>• ₹5,000 for 5-year validity</li>
+                <li>• Pre-shipment inspection</li>
+                <li>• Market development support</li>
+              </ul>
+              <div class="mt-4 text-xs text-warm-gray">
+                <strong>Benefits:</strong> Subsidies, trade fairs, buyer meets
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Key Documentation Framework -->
+        <section class="mb-16" id="documentation">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">3. Export Documentation Framework</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Essential Document Categories</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold text-lg mb-4 text-blue-800">Commercial Documents</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-file-invoice text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Commercial Invoice</div>
+                      <div class="text-sm text-warm-gray">Primary financial document with Incoterms reference</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-file-contract text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Proforma Invoice</div>
+                      <div class="text-sm text-warm-gray">Pre-shipment quotation with validity period</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-boxes text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Packing List</div>
+                      <div class="text-sm text-warm-gray">Detailed weight, dimensions, and markings</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold text-lg mb-4 text-green-800">Regulatory Documents</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-certificate text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Certificate of Origin</div>
+                      <div class="text-sm text-warm-gray">Country of manufacture certification</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-leaf text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Phytosanitary Certificate</div>
+                      <div class="text-sm text-warm-gray">Plant quarantine compliance</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-bug text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium">Fumigation Certificate</div>
+                      <div class="text-sm text-warm-gray">Methyl bromide treatment documentation</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Saudi-Specific Requirements -->
+          <div class="bg-gradient-to-r from-orange-50 to-red-50 rounded-xl p-8">
+            <h3 class="font-serif text-xl font-semibold mb-4 text-orange-800">
+              <i class="fas fa-flag mr-2"></i>Saudi Arabia Specific Requirements
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <h4 class="font-semibold mb-3">SABER Platform Compliance</h4>
+                <ul class="text-sm space-y-1 text-orange-700">
+                  <li>• Product Certificate of Conformity (PCoC)</li>
+                  <li>• Shipment Certificate (SCoC)</li>
+                  <li>• SFDA registration coordination</li>
+                  <li>• Authorized conformity assessment bodies</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-3">Labeling Requirements</h4>
+                <ul class="text-sm space-y-1 text-orange-700">
+                  <li>• Bilingual Arabic-English labeling</li>
+                  <li>• Nutritional information panels</li>
+                  <li>• Country of origin marking</li>
+                  <li>• Halal certification considerations</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Taxation Section -->
+        <section class="mb-16" id="taxation">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">4. Taxation, Refunds, and Export Incentives</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">GST Zero-Rating Mechanism</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-green-50 rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">Export Benefits</h4>
+                <ul class="space-y-2 text-sm text-green-700">
+                  <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i>No GST charged on export invoices</li>
+                  <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i>Full refund of unutilized ITC</li>
+                  <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i>Competitive pricing advantage</li>
+                  <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i>60-day refund timeline</li>
+                </ul>
+              </div>
+
+
+              <div class="bg-blue-50 rounded-lg p-6">
+                <h4 class="font-semibold text-blue-800 mb-4">Implementation Process</h4>
+                <ol class="space-y-2 text-sm text-blue-700">
+                  <li class="flex items-start"><span class="bg-blue-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">1</span>File GST returns with export details</li>
+                  <li class="flex items-start"><span class="bg-blue-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">2</span>Submit LUT for tax-free exports</li>
+                  <li class="flex items-start"><span class="bg-blue-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">3</span>Apply for refund via RFD-01</li>
+                  <li class="flex items-start"><span class="bg-blue-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">4</span>Receive credit to bank account</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-undo text-yellow-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">Duty Drawback</h4>
+              <p class="text-sm text-warm-gray mb-3">Refund of customs duties paid on imported inputs used for export production.</p>
+              <div class="text-xs text-warm-gray">
+                <strong>Process:</strong> DBK-01 filing via ICEGATE
+                <br/>
+                <strong>Timeline:</strong> 7-10 days direct credit
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-gift text-purple-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">RoDTEP Scheme</h4>
+              <p class="text-sm text-warm-gray mb-3">Remission of Duties and Taxes on Exported Products - WTO-compliant incentive.</p>
+              <div class="text-xs text-warm-gray">
+                <strong>Format:</strong> Electronic scrip transferable
+                <br/>
+                <strong>Rate:</strong> 0.5-4% of FOB value
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                <i class="fas fa-percentage text-red-600 text-xl"></i>
+              </div>
+              <h4 class="font-semibold text-lg mb-3">Interest Subvention</h4>
+              <p class="text-sm text-warm-gray mb-3">2-3% interest rebate on pre-shipment credit for MSME exporters.</p>
+              <div class="text-xs text-warm-gray">
+                <strong>Effective Rate:</strong> 6-8% p.a.
+                <br/>
+                <strong>Eligibility:</strong> Udyam registered
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Packaging Standards -->
+        <section class="mb-16" id="packaging">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">5. Packaging, Labeling, and Product Standards</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Packaging Material Specifications</h3>
+
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse">
+                <thead>
+                  <tr class="bg-sage bg-opacity-20">
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Material</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Characteristics</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Best Application</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Cost (₹/kg)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">PP Woven Bags</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Durable, moisture-resistant, printable</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">25kg, 50kg institutional packs</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">8-12</td>
+                  </tr>
+                  <tr class="bg-cream bg-opacity-50">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">PP with Inner Liner</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Enhanced moisture and pest protection</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">5kg, 10kg retail packs</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">12-18</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">BOPP Laminated PP</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">High-quality print, glossy appearance</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Premium retail, private label</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">15-25</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-4 text-indigo-800">Standard Export Packaging Sizes</h3>
+            <div class="grid md:grid-cols-4 gap-4">
+              <div class="bg-white rounded-lg p-4 text-center">
+                <div class="text-2xl font-bold text-indigo-600 mb-2">50kg</div>
+                <div class="font-medium text-sm mb-1">Bulk Institutional</div>
+                <div class="text-xs text-warm-gray">Maximum container efficiency</div>
+              </div>
+              <div class="bg-white rounded-lg p-4 text-center">
+                <div class="text-2xl font-bold text-indigo-600 mb-2">25kg</div>
+                <div class="font-medium text-sm mb-1">Institutional/Retail</div>
+                <div class="text-xs text-warm-gray">Balanced approach</div>
+              </div>
+              <div class="bg-white rounded-lg p-4 text-center">
+                <div class="text-2xl font-bold text-indigo-600 mb-2">10kg</div>
+                <div class="font-medium text-sm mb-1">Retail-Ready</div>
+                <div class="text-xs text-warm-gray">15-25% price premium</div>
+              </div>
+              <div class="bg-white rounded-lg p-4 text-center">
+                <div class="text-2xl font-bold text-indigo-600 mb-2">5kg</div>
+                <div class="font-medium text-sm mb-1">Premium Retail</div>
+                <div class="text-xs text-warm-gray">25-40% price premium</div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Saudi Market Labeling Requirements</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <h4 class="font-semibold mb-3 text-orange-600">Mandatory Elements</h4>
+                <ul class="space-y-2 text-sm">
+                  <li class="flex items-center"><i class="fas fa-dot-circle text-orange-500 mr-2"></i>Product name (Arabic &amp; English)</li>
+                  <li class="flex items-center"><i class="fas fa-dot-circle text-orange-500 mr-2"></i>Net weight with metric units</li>
+                  <li class="flex items-center"><i class="fas fa-dot-circle text-orange-500 mr-2"></i>Country of origin marking</li>
+                  <li class="flex items-center"><i class="fas fa-dot-circle text-orange-500 mr-2"></i>Batch/lot number for traceability</li>
+                  <li class="flex items-center"><i class="fas fa-dot-circle text-orange-500 mr-2"></i>Best before date (Gregorian &amp; Hijri)</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-3 text-purple-600">Quality Assurance</h4>
+                <ul class="space-y-2 text-sm">
+                  <li class="flex items-center"><i class="fas fa-star text-purple-500 mr-2"></i>FSSAI license number display</li>
+                  <li class="flex items-center"><i class="fas fa-star text-purple-500 mr-2"></i>APEDA certification mark</li>
+                  <li class="flex items-center"><i class="fas fa-star text-purple-500 mr-2"></i>Storage instructions (Arabic preferred)</li>
+                  <li class="flex items-center"><i class="fas fa-star text-purple-500 mr-2"></i>Manufacturer/packer details</li>
+                  <li class="flex items-center"><i class="fas fa-star text-purple-500 mr-2"></i>Halal status indication (if certified)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Freight and Logistics -->
+        <section class="mb-16" id="freight">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">6. Freight, Logistics, and Container Management</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Container Size Comparison</h3>
+
+
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="bg-blue-50 rounded-lg p-6">
+                <h4 class="font-semibold text-blue-800 mb-4">20ft Standard Container</h4>
+                <div class="space-y-2 text-sm text-blue-700">
+                  <div><strong>Dimensions:</strong> 5.9m × 2.35m × 2.39m</div>
+                  <div><strong>Volume:</strong> 33.2 CBM</div>
+                  <div><strong>Rice Capacity:</strong> 25MT (500 × 50kg bags)</div>
+                  <div><strong>Payload:</strong> 28,280kg</div>
+                </div>
+                <div class="mt-4 p-2 bg-blue-100 rounded text-xs text-blue-800">
+                  <strong>Recommended for:</strong> First shipments, budget constraint
+                </div>
+              </div>
+
+
+              <div class="bg-green-50 rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">40ft Standard Container</h4>
+                <div class="space-y-2 text-sm text-green-700">
+                  <div><strong>Dimensions:</strong> 12.03m × 2.35m × 2.39m</div>
+                  <div><strong>Volume:</strong> 67.7 CBM</div>
+                  <div><strong>Rice Capacity:</strong> 50MT (1,000 × 50kg bags)</div>
+                  <div><strong>Payload:</strong> 26,780kg</div>
+                </div>
+                <div class="mt-4 p-2 bg-green-100 rounded text-xs text-green-800">
+                  <strong>Recommended for:</strong> Volume operations, cost efficiency
+                </div>
+              </div>
+
+
+              <div class="bg-purple-50 rounded-lg p-6">
+                <h4 class="font-semibold text-purple-800 mb-4">40ft High Cube</h4>
+                <div class="space-y-2 text-sm text-purple-700">
+                  <div><strong>Dimensions:</strong> 12.03m × 2.35m × 2.69m</div>
+                  <div><strong>Volume:</strong> 76.3 CBM</div>
+                  <div><strong>Rice Capacity:</strong> 55MT (1,100 × 50kg bags)</div>
+                  <div><strong>Payload:</strong> 28,600kg</div>
+                </div>
+                <div class="mt-4 p-2 bg-purple-100 rounded text-xs text-purple-800">
+                  <strong>Recommended for:</strong> Maximum volume, established operations
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-sage to-cream rounded-xl p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-charcoal">India to Saudi Arabia Transit Times</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-sage">Direct Routes (Preferred)</h4>
+                <div class="space-y-3">
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">Mundra → Jeddah</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">8-10 days</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">Mundra → Dammam</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">10-12 days</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">JNPT → Jeddah</span>
+                    <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-semibold">12-14 days</span>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-warm-gray">With Transshipment</h4>
+                <div class="space-y-3">
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">Via Colombo/Salalah</span>
+                    <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-semibold">+3-5 days</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">Via Singapore</span>
+                    <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-semibold">+5-7 days</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <span class="font-medium">Port Congestion Delay</span>
+                    <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-semibold">+2-7 days</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Freight Forwarder Selection Criteria</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <h4 class="font-semibold text-blue-800">Essential Credentials</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-check text-blue-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">FIATA Membership</div>
+                      <div class="text-sm text-warm-gray">International standards compliance</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-check text-blue-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">IATA Cargo Agent</div>
+                      <div class="text-sm text-warm-gray">Air freight booking authority</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-check text-blue-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">CHA License</div>
+                      <div class="text-sm text-warm-gray">Customs clearance authorization</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="space-y-4">
+                <h4 class="font-semibold text-purple-800">Service Scope</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-purple-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-star text-purple-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">Carrier Booking</div>
+                      <div class="text-sm text-warm-gray">Vessel/airline selection and negotiation</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-purple-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-star text-purple-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">Documentation</div>
+                      <div class="text-sm text-warm-gray">Shipping bill, B/L, certificate compilation</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div class="w-6 h-6 bg-purple-100 rounded-full flex items-center justify-center mt-0.5">
+                      <i class="fas fa-star text-purple-600 text-xs"></i>
+                    </div>
+                    <div>
+                      <div class="font-medium">Destination Delivery</div>
+                      <div class="text-sm text-warm-gray">Agent network and import clearance</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Incoterms Section -->
+        <section class="mb-16" id="incoterms">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">7. Incoterms 2020: Practical Application</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Incoterms Comparison for Rice Exports</h3>
+
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse">
+                <thead>
+                  <tr class="bg-sage bg-opacity-20">
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Incoterm</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Seller Cost</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Seller Risk</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Buyer Preference</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Recommendation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">EXW</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Minimal</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Minimal</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Low</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3"><span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">Rarely Recommended</span></td>
+                  </tr>
+                  <tr class="bg-cream bg-opacity-50">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">FOB</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Moderate</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Moderate</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">High</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3"><span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-semibold">Standard Choice</span></td>
+                  </tr>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">CIF</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Higher</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Moderate</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Moderate</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3"><span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Service Differentiation</span></td>
+                  </tr>
+                  <tr class="bg-cream bg-opacity-50">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">CFR</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Higher</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Moderate</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Low</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">Limited Application</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-indigo-800">FOB (Free On Board) - Recommended Approach</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-blue-700">Seller&#39;s Obligations</h4>
+                <ul class="space-y-2 text-sm text-blue-600">
+                  <li class="flex items-start"><i class="fas fa-arrow-right mt-1 mr-2"></i>Export clearance and documentation</li>
+                  <li class="flex items-start"><i class="fas fa-arrow-right mt-1 mr-2"></i>Inland transport to port of loading</li>
+                  <li class="flex items-start"><i class="fas fa-arrow-right mt-1 mr-2"></i>Delivery on board vessel</li>
+                  <li class="flex items-start"><i class="fas fa-arrow-right mt-1 mr-2"></i>Bill of lading procurement</li>
+                  <li class="flex items-start"><i class="fas fa-arrow-right mt-1 mr-2"></i>Cost coverage to loading point</li>
+                </ul>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-indigo-700">Risk &amp; Cost Transfer</h4>
+                <div class="bg-white rounded-lg p-4 mb-4">
+                  <div class="text-center">
+                    <div class="text-lg font-bold text-indigo-600">Transfer Point</div>
+                    <div class="text-sm text-warm-gray">Goods pass ship&#39;s rail</div>
+                    <div class="w-12 h-0.5 bg-indigo-300 mx-auto my-2"></div>
+                    <div class="text-xs text-warm-gray">At named port of loading</div>
+                  </div>
+                </div>
+                <ul class="space-y-2 text-sm text-indigo-600">
+                  <li class="flex items-start"><i class="fas fa-shield-alt mt-1 mr-2"></i>Buyer assumes ocean freight costs</li>
+                  <li class="flex items-start"><i class="fas fa-shield-alt mt-1 mr-2"></i>Buyer arranges marine insurance</li>
+                  <li class="flex items-start"><i class="fas fa-shield-alt mt-1 mr-2"></i>Buyer handles import clearance</li>
+                  <li class="flex items-start"><i class="fas fa-shield-alt mt-1 mr-2"></i>Destination delivery responsibility</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Payment Term Alignment with Incoterms</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-green-700">Recommended Combinations</h4>
+                <div class="space-y-3">
+                  <div class="bg-green-50 rounded-lg p-3">
+                    <div class="font-medium text-green-800">Advance Payment + FOB</div>
+                    <div class="text-sm text-green-600">Minimal seller risk, buyer assumes logistics</div>
+                  </div>
+                  <div class="bg-green-50 rounded-lg p-3">
+                    <div class="font-medium text-green-800">L/C at Sight + FOB</div>
+                    <div class="text-sm text-green-600">Bank security with documentary control</div>
+                  </div>
+                  <div class="bg-green-50 rounded-lg p-3">
+                    <div class="font-medium text-green-800">D/P + CIF</div>
+                    <div class="text-sm text-green-600">Document control with service differentiation</div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-red-700">Risky Combinations (Avoid)</h4>
+                <div class="space-y-3">
+                  <div class="bg-red-50 rounded-lg p-3">
+                    <div class="font-medium text-red-800">Open Account + EXW</div>
+                    <div class="text-sm text-red-600">Maximum risk with minimal control</div>
+                  </div>
+                  <div class="bg-red-50 rounded-lg p-3">
+                    <div class="font-medium text-red-800">D/A + Any Term</div>
+                    <div class="text-sm text-red-600">Extended credit without bank security</div>
+                  </div>
+                  <div class="bg-red-50 rounded-lg p-3">
+                    <div class="font-medium text-red-800">Unconfirmed L/C + High Value</div>
+                    <div class="text-sm text-red-600">Country risk exposure</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Trade Finance Section -->
+        <section class="mb-16" id="trade-finance">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">8. Trade Finance and Payment Methods</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Payment Method Progression Strategy</h3>
+
+
+            <div class="mermaid-container mb-6">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="放大">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="缩小">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="重置">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              <div class="mermaid">
+                flowchart TD
+                A[&#34;Market Entry: Shipments 1-3&#34;] --&gt; B[&#34;Relationship Development: Shipments 4-10&#34;]
+                B --&gt; C[&#34;Volume Expansion: Shipments 11+&#34;]
+                C --&gt; D[&#34;Strategic Partnership&#34;]
+
+
+                A1[&#34;30% Advance
+                <br/>70% L/C at sight&#34;] --&gt; A
+                B1[&#34;Unconfirmed L/C at sight&#34;] --&gt; B
+                C1[&#34;D/P or Open Account
+                <br/>with ECGC&#34;] --&gt; C
+                D1[&#34;Open Account
+                <br/>Negotiated Terms&#34;] --&gt; D
+
+
+                style A1 fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style B1 fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style C1 fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style D1 fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+              </div>
+            </div>
+
+
+            <div class="grid md:grid-cols-4 gap-4">
+              <div class="bg-blue-50 rounded-lg p-4 text-center">
+                <div class="text-lg font-bold text-blue-800 mb-2">Phase 1</div>
+                <div class="font-medium text-sm mb-1">Market Entry</div>
+                <div class="text-xs text-blue-600">Advance + L/C</div>
+              </div>
+              <div class="bg-green-50 rounded-lg p-4 text-center">
+                <div class="text-lg font-bold text-green-800 mb-2">Phase 2</div>
+                <div class="font-medium text-sm mb-1">Development</div>
+                <div class="text-xs text-green-600">Unconfirmed L/C</div>
+              </div>
+              <div class="bg-yellow-50 rounded-lg p-4 text-center">
+                <div class="text-lg font-bold text-yellow-800 mb-2">Phase 3</div>
+                <div class="font-medium text-sm mb-1">Expansion</div>
+                <div class="text-xs text-yellow-600">D/P with ECGC</div>
+              </div>
+              <div class="bg-purple-50 rounded-lg p-4 text-center">
+                <div class="text-lg font-bold text-purple-800 mb-2">Phase 4</div>
+                <div class="font-medium text-sm mb-1">Partnership</div>
+                <div class="text-xs text-purple-600">Open Account</div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Letter of Credit (L/C) Security Layers</h3>
+              <div class="space-y-4">
+                <div class="flex items-start space-x-3">
+                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <span class="text-blue-600 text-xs font-bold">1</span>
+                  </div>
+                  <div>
+                    <div class="font-medium">Irrevocable Credit</div>
+                    <div class="text-sm text-warm-gray">Cannot be amended/cancelled without consent</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <span class="text-blue-600 text-xs font-bold">2</span>
+                  </div>
+                  <div>
+                    <div class="font-medium">Confirmation Option</div>
+                    <div class="text-sm text-warm-gray">Bank in seller&#39;s country adds guarantee</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <span class="text-blue-600 text-xs font-bold">3</span>
+                  </div>
+                  <div>
+                    <div class="font-medium">Documentary Control</div>
+                    <div class="text-sm text-warm-gray">Strict compliance under UCP 600 rules</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">ECGC Payment Protection</h3>
+              <div class="bg-green-50 rounded-lg p-4 mb-4">
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-green-700 mb-1">90-95%</div>
+                  <div class="text-sm text-green-600">Invoice Value Coverage</div>
+                </div>
+              </div>
+              <div class="space-y-2 text-sm">
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Commercial Risk</span>
+                  <span class="font-medium">✓ Covered</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Political Risk</span>
+                  <span class="font-medium">✓ Covered</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Premium Cost</span>
+                  <span class="font-medium">0.3-0.5%</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Claim Timeline</span>
+                  <span class="font-medium">30-60 days</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-red-50 to-orange-50 rounded-xl p-8">
+            <h3 class="font-serif text-xl font-semibold mb-4 text-red-800">Risk Assessment Framework</h3>
+
+
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="bg-white rounded-lg p-4">
+                <h4 class="font-semibold text-red-700 mb-3">Buyer Assessment</h4>
+                <ul class="text-sm text-red-600 space-y-1">
+                  <li>• ECGC credit report</li>
+                  <li>• Bank reference verification</li>
+                  <li>• Trade reference checks</li>
+                  <li>• Financial statement analysis</li>
+                  <li>• Payment history tracking</li>
+                </ul>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-4">
+                <h4 class="font-semibold text-orange-700 mb-3">Country Risk</h4>
+                <ul class="text-sm text-orange-600 space-y-1">
+                  <li>• ECGC country classification</li>
+                  <li>• Currency convertibility</li>
+                  <li>• Political stability index</li>
+                  <li>• Transfer restriction history</li>
+                  <li>• Bilateral trade relations</li>
+                </ul>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-4">
+                <h4 class="font-semibold text-yellow-700 mb-3">Relationship Factors</h4>
+                <ul class="text-sm text-yellow-600 space-y-1">
+                  <li>• Transaction history length</li>
+                  <li>• Communication quality</li>
+                  <li>• Dispute resolution pattern</li>
+                  <li>• Payment timeliness</li>
+                  <li>• Mutual trust development</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Pricing Section -->
+        <section class="mb-16" id="pricing">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">9. Pricing Strategy and Landed Cost Calculation</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Comprehensive Cost Breakdown Example</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-blue-800">Product Cost Components</h4>
+                <div class="space-y-3">
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Rice Procurement (25MT × ₹40/kg)</span>
+                    <span class="font-medium">₹1,000,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Processing &amp; Milling (₹4/kg)</span>
+                    <span class="font-medium">₹100,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Packaging 25kg bags (₹18/kg)</span>
+                    <span class="font-medium">₹450,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Quality Testing &amp; Certification</span>
+                    <span class="font-medium">₹20,000</span>
+                  </div>
+                  <div class="border-t border-warm-gray border-opacity-30 pt-2">
+                    <div class="flex justify-between font-semibold text-blue-800">
+                      <span>Total Product Cost</span>
+                      <span>₹1,570,000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-green-800">Export Cost Components</h4>
+                <div class="space-y-3">
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Inland Transportation</span>
+                    <span class="font-medium">₹75,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Port Handling &amp; Terminal</span>
+                    <span class="font-medium">₹25,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Customs Clearance (CHA)</span>
+                    <span class="font-medium">₹12,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Ocean Freight (Mundra-Jeddah)</span>
+                    <span class="font-medium">₹85,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Marine Insurance</span>
+                    <span class="font-medium">₹25,000</span>
+                  </div>
+                  <div class="border-t border-warm-gray border-opacity-30 pt-2">
+                    <div class="flex justify-between font-semibold text-green-800">
+                      <span>Total Export Costs</span>
+                      <span>₹257,000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="mt-8 bg-sage bg-opacity-20 rounded-lg p-6">
+              <div class="grid md:grid-cols-3 gap-4 text-center">
+                <div>
+                  <div class="text-2xl font-bold text-charcoal">₹1,827,000</div>
+                  <div class="text-sm text-warm-gray">Total FOB Cost</div>
+                  <div class="text-xs text-warm-gray">(₹73.08/kg)</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-charcoal">₹1,852,000</div>
+                  <div class="text-sm text-warm-gray">Total CIF Cost</div>
+                  <div class="text-xs text-warm-gray">(₹74.08/kg)</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-accent">₹2,129,800</div>
+                  <div class="text-sm text-warm-gray">Selling Price</div>
+                  <div class="text-xs text-warm-gray">(15% margin)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Margin Benchmarks</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Commodity Non-Basmati</span>
+                  <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs font-semibold">8-12%</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Premium Non-Basmati</span>
+                  <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-xs font-semibold">12-18%</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Standard Basmati</span>
+                  <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs font-semibold">15-20%</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Premium/Aged Basmati</span>
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-semibold">20-25%</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Budget Allocation (₹15 Lakh)</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Registration &amp; Licensing</span>
+                  <span class="font-medium">₹30,000 (2%)</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Market Development</span>
+                  <span class="font-medium">₹250,000 (16.7%)</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">First Shipment</span>
+                  <span class="font-medium">₹900,000 (60%)</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Operational Reserve</span>
+                  <span class="font-medium">₹320,000 (21.3%)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Compliance Section -->
+        <section class="mb-16" id="compliance">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">10. Export Compliance and Customs Procedures</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Indian Export Clearance Process</h3>
+
+
+            <div class="mermaid-container mb-6">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="放大">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="缩小">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="重置">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              <div class="mermaid">
+                flowchart TD
+                A[&#34;Shipping Bill Filing
+                <br/>via ICEGATE&#34;] --&gt; B{&#34;Risk Assessment&#34;}
+
+
+                B --&gt;|&#34;Green Channel&#34;| C[&#34;No Examination
+                <br/>4-8 hours&#34;]
+                B --&gt;|&#34;Yellow Channel&#34;| D[&#34;Document Verification
+                <br/>1-2 days&#34;]
+                B --&gt;|&#34;Red Channel&#34;| E[&#34;Physical Examination
+                <br/>2-5 days&#34;]
+
+
+                C --&gt; F[&#34;Let Export Order
+                <br/>LEO Issued&#34;]
+                D --&gt; F
+                E --&gt; F
+
+
+                F --&gt; G[&#34;Cargo Movement
+                <br/>to Terminal&#34;]
+                G --&gt; H[&#34;Vessel Loading
+                <br/>B/L Issued&#34;]
+                H --&gt; I[&#34;Incentive Claims
+                <br/>GST Refund, Drawback&#34;]
+
+
+                style A fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style B fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#92400e
+                style C fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#166534
+                style D fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#92400e
+                style E fill:#fef2f2,stroke:#dc2626,stroke-width:2px,color:#991b1b
+                style F fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#166534
+                style G fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style H fill:#e8f4fd,stroke:#1e40af,stroke-width:2px,color:#1e3a8a
+                style I fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#5b21b6
+              </div>
+            </div>
+
+
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="bg-green-50 rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">Green Channel</h4>
+                <ul class="text-sm text-green-700 space-y-2">
+                  <li>• Document verification only</li>
+                  <li>• 4-8 hours processing</li>
+                  <li>• ~70% of established exporters</li>
+                  <li>• No physical examination</li>
+                  <li>• Fast-track authorization</li>
+                </ul>
+                <div class="mt-4 p-2 bg-green-100 rounded text-xs text-green-800">
+                  <strong>Eligibility:</strong> 6-12 months clean compliance history
+                </div>
+              </div>
+
+
+              <div class="bg-yellow-50 rounded-lg p-6">
+                <h4 class="font-semibold text-yellow-800 mb-4">Yellow Channel</h4>
+                <ul class="text-sm text-yellow-700 space-y-2">
+                  <li>• Document verification</li>
+                  <li>• Selective examination</li>
+                  <li>• 1-2 days processing</li>
+                  <li>• Random selection basis</li>
+                  <li>• Moderate scrutiny</li>
+                </ul>
+                <div class="mt-4 p-2 bg-yellow-100 rounded text-xs text-yellow-800">
+                  <strong>Typical for:</strong> New exporters, moderate risk profile
+                </div>
+              </div>
+
+
+              <div class="bg-red-50 rounded-lg p-6">
+                <h4 class="font-semibold text-red-800 mb-4">Red Channel</h4>
+                <ul class="text-sm text-red-700 space-y-2">
+                  <li>• Full physical examination</li>
+                  <li>• Detailed documentation</li>
+                  <li>• 2-5 days processing</li>
+                  <li>• High-risk category</li>
+                  <li>• Intelligence-based selection</li>
+                </ul>
+                <div class="mt-4 p-2 bg-red-100 rounded text-xs text-red-800">
+                  <strong>Common for:</strong> New exporters, first 2-3 shipments
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-orange-50 to-red-50 rounded-xl p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-orange-800">Saudi Arabia Import Compliance</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-orange-700">SFDA Registration Process</h4>
+                <ol class="space-y-3 text-sm text-orange-600">
+                  <li class="flex items-start"><span class="bg-orange-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">1</span>
+                    <div>
+                      <div class="font-medium">Product Classification</div>
+                      <div class="text-xs">Determine HS code and regulatory category</div>
+                    </div>
+                  </li>
+                  <li class="flex items-start"><span class="bg-orange-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">2</span>
+                    <div>
+                      <div class="font-medium">Technical Documentation</div>
+                      <div class="text-xs">Specifications, processing, quality control</div>
+                    </div>
+                  </li>
+                  <li class="flex items-start"><span class="bg-orange-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">3</span>
+                    <div>
+                      <div class="font-medium">Registration Approval</div>
+                      <div class="text-xs">4-8 weeks processing timeline</div>
+                    </div>
+                  </li>
+                  <li class="flex items-start"><span class="bg-orange-600 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs mr-2 mt-0.5">4</span>
+                    <div>
+                      <div class="font-medium">Shipment Notification</div>
+                      <div class="text-xs">2-3 days for subsequent shipments</div>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-red-700">Quality Inspection Protocols</h4>
+                <div class="space-y-3">
+                  <div class="bg-white rounded-lg p-3">
+                    <div class="flex justify-between items-center mb-1">
+                      <span class="font-medium text-sm">Document Verification</span>
+                      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">100%</span>
+                    </div>
+                    <div class="text-xs text-warm-gray">Certificate authenticity, labeling compliance</div>
+                  </div>
+                  <div class="bg-white rounded-lg p-3">
+                    <div class="flex justify-between items-center mb-1">
+                      <span class="font-medium text-sm">Physical Inspection</span>
+                      <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">10-30%</span>
+                    </div>
+                    <div class="text-xs text-warm-gray">Condition, quantity, packaging integrity</div>
+                  </div>
+                  <div class="bg-white rounded-lg p-3">
+                    <div class="flex justify-between items-center mb-1">
+                      <span class="font-medium text-sm">Laboratory Sampling</span>
+                      <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">5-15%</span>
+                    </div>
+                    <div class="text-xs text-warm-gray">Pesticide residues, heavy metals, microbiology</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Documentation Compliance Checklist</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-blue-800">Pre-Shipment Verification</h4>
+                <div class="space-y-2">
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-blue-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Commercial invoice value and description accuracy</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-blue-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Packing list quantity and weight reconciliation</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-blue-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Bill of lading consignee and port pairs correct</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-blue-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Certificate of origin validity and issuing authority</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-blue-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Phytosanitary certificate treatment date and validity</span>
+                  </label>
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-green-800">L/C Specific Checks</h4>
+                <div class="space-y-2">
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-green-600 rounded" type="checkbox"/>
+                    <span class="text-sm">L/C expiry date after shipment date</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-green-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Document requirements match capabilities</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-green-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Amendments processed if required</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-green-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Insurance coverage meets L/C requirement</span>
+                  </label>
+                  <label class="flex items-center space-x-3 cursor-pointer">
+                    <input class="form-checkbox h-4 w-4 text-green-600 rounded" type="checkbox"/>
+                    <span class="text-sm">Presentation timeline within L/C validity</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Buyer Identification -->
+        <section class="mb-16" id="buyers">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">11. Buyer Identification and Market Development</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">B2B Online Marketplace Strategy</h3>
+
+
+            <div class="grid md:grid-cols-4 gap-6">
+              <div class="bg-blue-50 rounded-lg p-6">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                  <i class="fas fa-store text-blue-600 text-xl"></i>
+                </div>
+                <h4 class="font-semibold text-blue-800 mb-3">Alibaba.com</h4>
+                <ul class="text-sm text-blue-600 space-y-1">
+                  <li>• Gold Supplier: ₹80k-150k/year</li>
+                  <li>• Verified status benefits</li>
+                  <li>• RFQ response &lt;4 hours</li>
+                  <li>• Trade Assurance program</li>
+                </ul>
+                <div class="mt-4 p-2 bg-blue-100 rounded text-xs text-blue-800">
+                  <strong>Best for:</strong> Global reach, Saudi buyer access
+                </div>
+              </div>
+
+
+              <div class="bg-green-50 rounded-lg p-6">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                  <i class="fas fa-indian-rupee-sign text-green-600 text-xl"></i>
+                </div>
+                <h4 class="font-semibold text-green-800 mb-3">IndiaMART</h4>
+                <ul class="text-sm text-green-600 space-y-1">
+                  <li>• ₹20k-50k annual cost</li>
+                  <li>• Domestic buyer focus</li>
+                  <li>• Lower competition</li>
+                  <li>• Trading house connections</li>
+                </ul>
+                <div class="mt-4 p-2 bg-green-100 rounded text-xs text-green-800">
+                  <strong>Best for:</strong> Re-export pathway to Saudi
+                </div>
+              </div>
+
+
+              <div class="bg-purple-50 rounded-lg p-6">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                  <i class="fas fa-globe text-purple-600 text-xl"></i>
+                </div>
+                <h4 class="font-semibold text-purple-800 mb-3">Global Sources</h4>
+                <ul class="text-sm text-purple-600 space-y-1">
+                  <li>• ₹60k-120k annual cost</li>
+                  <li>• Quality buyer focus</li>
+                  <li>• Verified supplier emphasis</li>
+                  <li>• Premium positioning</li>
+                </ul>
+                <div class="mt-4 p-2 bg-purple-100 rounded text-xs text-purple-800">
+                  <strong>Best for:</strong> Established volume operations
+                </div>
+              </div>
+
+
+              <div class="bg-yellow-50 rounded-lg p-6">
+                <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                  <i class="fas fa-seedling text-yellow-600 text-xl"></i>
+                </div>
+                <h4 class="font-semibold text-yellow-800 mb-3">Tradologie</h4>
+                <ul class="text-sm text-yellow-600 space-y-1">
+                  <li>• ₹30k-60k annual cost</li>
+                  <li>• Commodity specialization</li>
+                  <li>• Standardized contracting</li>
+                  <li>• Direct mill connections</li>
+                </ul>
+                <div class="mt-4 p-2 bg-yellow-100 rounded text-xs text-yellow-800">
+                  <strong>Best for:</strong> Volume transactions, price discovery
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-sage to-cream rounded-xl p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-charcoal">Trade Fair Participation Strategy</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-sage">Gulfood Dubai - Premier Platform</h4>
+                <div class="space-y-3">
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Timing:</span>
+                    <span class="font-medium">February annually</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Cost (after subsidy):</span>
+                    <span class="font-medium">₹200k-400k</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">Saudi Buyer Concentration:</span>
+                    <span class="font-medium text-green-600">High</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-warm-gray">APEDA Subsidy:</span>
+                    <span class="font-medium">50-75%</span>
+                  </div>
+                </div>
+                <div class="mt-4 p-2 bg-sage bg-opacity-20 rounded text-xs text-sage">
+                  <strong>Recommended:</strong> First participation with India Pavilion
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-warm-gray">Alternative Events</h4>
+                <div class="space-y-3">
+                  <div class="border-b border-warm-gray border-opacity-30 pb-2">
+                    <div class="font-medium text-sm">Saudi Food Show (Riyadh)</div>
+                    <div class="text-xs text-warm-gray">Direct market access, higher cost</div>
+                  </div>
+                  <div class="border-b border-warm-gray border-opacity-30 pb-2">
+                    <div class="font-medium text-sm">SIAL Middle East (Abu Dhabi)</div>
+                    <div class="text-xs text-warm-gray">Regional coverage, biennial</div>
+                  </div>
+                  <div class="border-b border-warm-gray border-opacity-30 pb-2">
+                    <div class="font-medium text-sm">Virtual Trade Fairs</div>
+                    <div class="text-xs text-warm-gray">Cost-effective exploration</div>
+                  </div>
+                </div>
+                <div class="mt-4 p-2 bg-warm-gray bg-opacity-20 rounded text-xs text-warm-gray">
+                  <strong>Consider:</strong> After establishing market presence
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Export Promotion Council Resources</h3>
+
+
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="bg-blue-50 rounded-lg p-6">
+                <h4 class="font-semibold text-blue-800 mb-4">APEDA Benefits</h4>
+                <ul class="text-sm text-blue-600 space-y-2">
+                  <li>• Market intelligence reports</li>
+                  <li>• Buyer-seller meets</li>
+                  <li>• Financial assistance schemes</li>
+                  <li>• Quality testing services</li>
+                  <li>• Export promotion subsidies</li>
+                </ul>
+                <div class="mt-4 text-xs text-blue-700">
+                  <strong>Registration:</strong> Mandatory for rice exporters
+                </div>
+              </div>
+
+
+              <div class="bg-green-50 rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">FIEO Membership</h4>
+                <ul class="text-sm text-green-600 space-y-2">
+                  <li>• Export documentation training</li>
+                  <li>• Policy advocacy</li>
+                  <li>• Grievance resolution</li>
+                  <li>• Trade fair facilitation</li>
+                  <li>• Market access support</li>
+                </ul>
+                <div class="mt-4 text-xs text-green-700">
+                  <strong>Fee:</strong> ₹3k-10k annually
+                </div>
+              </div>
+
+
+              <div class="bg-purple-50 rounded-lg p-6">
+                <h4 class="font-semibold text-purple-800 mb-4">TPCI Access</h4>
+                <ul class="text-sm text-purple-600 space-y-2">
+                  <li>• Product-specific market development</li>
+                  <li>• International office network</li>
+                  <li>• Buyer database access</li>
+                  <li>• Trade delegation organization</li>
+                  <li>• Business matchmaking</li>
+                </ul>
+                <div class="mt-4 text-xs text-purple-700">
+                  <strong>Focus:</strong> Agricultural products specialization
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Marketing Section -->
+        <section class="mb-16" id="marketing">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">12. Practical Marketing and Sales Execution</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Product Listing Optimization Framework</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-blue-50 rounded-lg p-6">
+                <h4 class="font-semibold text-blue-800 mb-4">Title Structure Formula</h4>
+                <div class="bg-white rounded-lg p-4 mb-4">
+                  <div class="text-sm font-mono text-blue-700">
+                    [Variety] + [Origin] + [Grade] + [Processing] + [Packaging] + [Certification]
+                  </div>
+                </div>
+                <div class="text-xs text-blue-600">
+                  <strong>Example:</strong> &#34;Indian Sona Masoori Rice, Premium Grade, Steam Processed, 25kg PP Bags with Liner, APEDA Certified, Export Quality&#34;
+                </div>
+
+
+                <h4 class="font-semibold text-blue-800 mt-6 mb-4">Keyword Integration</h4>
+                <ul class="text-sm text-blue-600 space-y-1">
+                  <li>• &#34;basmati biryani rice&#34;</li>
+                  <li>• &#34;long grain parboiled&#34;</li>
+                  <li>• &#34;wholesale rice supplier&#34;</li>
+                  <li>• &#34;25kg rice bags&#34;</li>
+                  <li>• &#34;export quality rice&#34;</li>
+                </ul>
+              </div>
+
+
+              <div class="bg-green-50 rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">Technical Specifications Display</h4>
+                <div class="bg-white rounded-lg p-4 mb-4">
+                  <div class="text-sm font-medium text-green-700 mb-2">Quality Parameters</div>
+                  <div class="grid grid-cols-2 gap-2 text-xs text-green-600">
+                    <div>Moisture: &lt;14%</div>
+                    <div>Broken: &lt;5%</div>
+                    <div>Foreign Matter: &lt;0.5%</div>
+                    <div>Purity: &gt;95%</div>
+                  </div>
+                </div>
+
+
+                <h4 class="font-semibold text-green-800 mt-6 mb-4">Certification Badges</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">APEDA Certified</span>
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">FSSAI Licensed</span>
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">ISO 22000</span>
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Phytosanitary</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Inquiry Response Framework</h3>
+              <div class="space-y-4">
+                <div class="bg-blue-50 rounded-lg p-4">
+                  <div class="font-medium text-blue-800 mb-2">RFQ Response Timeline</div>
+                  <div class="text-sm text-blue-700 space-y-1">
+                    <div>• <strong>4-8 hours:</strong> Initial acknowledgment</div>
+                    <div>• <strong>24 hours:</strong> Complete quotation</div>
+                    <div>• <strong>3 days:</strong> Sample dispatch if requested</div>
+                    <div>• <strong>7 days:</strong> Follow-up communication</div>
+                  </div>
+                </div>
+
+
+                <div class="bg-green-50 rounded-lg p-4">
+                  <div class="font-medium text-green-800 mb-2">Essential Response Elements</div>
+                  <div class="text-sm text-green-700 space-y-1">
+                    <div>• Specification confirmation</div>
+                    <div>• Detailed pricing breakdown</div>
+                    <div>• Company introduction</div>
+                    <div>• Quality assurance protocols</div>
+                    <div>• Sample availability offer</div>
+                    <div>• Clear next steps</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Visual Content Investment</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Product Photography</span>
+                  <span class="font-medium">₹25k-50k</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Facility Documentation</span>
+                  <span class="font-medium">₹15k-30k</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Process Video</span>
+                  <span class="font-medium">₹30k-60k</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-warm-gray">Label Design (Bilingual)</span>
+                  <span class="font-medium">₹15k-30k</span>
+                </div>
+                <div class="border-t border-warm-gray border-opacity-30 pt-2">
+                  <div class="flex justify-between font-semibold">
+                    <span>Total Investment</span>
+                    <span>₹85k-170k</span>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="mt-4 p-3 bg-yellow-50 rounded-lg">
+                <div class="text-xs text-yellow-800">
+                  <i class="fas fa-lightbulb mr-1"></i>
+                  <strong>ROI Timeline:</strong> Professional visuals typically pay back within 2-3 successful shipments through improved conversion rates and premium positioning.
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-sage to-cream rounded-xl p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-charcoal">Sample Shipment Preparation Checklist</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-sage">Essential Elements</h4>
+                <div class="space-y-3">
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">2-5kg representative sample quantity</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">Retail-ready packaging presentation</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">Complete bilingual labeling</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">Pro forma invoice with specifications</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">Company profile and credentials</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-check-square text-sage"></i>
+                    <span class="text-sm">Quality certificate copies</span>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold mb-4 text-warm-gray">Logistics Considerations</h4>
+                <div class="space-y-3">
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-shipping-fast text-warm-gray"></i>
+                    <span class="text-sm">DHL/FedEx/UPS courier service</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-shipping-fast text-warm-gray"></i>
+                    <span class="text-sm">3-5 day delivery commitment</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-shipping-fast text-warm-gray"></i>
+                    <span class="text-sm">Tracking number and delivery confirmation</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-shipping-fast text-warm-gray"></i>
+                    <span class="text-sm">Customs documentation for smooth clearance</span>
+                  </div>
+                  <div class="flex items-center space-x-3">
+                    <i class="fas fa-shipping-fast text-warm-gray"></i>
+                    <span class="text-sm">Follow-up plan post-delivery</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Workflow Section -->
+        <section class="mb-16" id="workflow">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">13. End-to-End Logistics Workflow</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Complete Logistics Timeline</h3>
+
+
+            <div class="mermaid-container">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="放大">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="缩小">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="重置">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              <div class="mermaid">
+                timeline
+                title Export Logistics Timeline (12-18 Weeks)
+
+
+                Weeks 1-3 : &#34;Pre-Shipment Phase&#34;
+                : &#34;Miller Selection &amp; Contracting&#34;
+                : &#34;Quality Testing &amp; Certification&#34;
+                : &#34;Packaging Procurement&#34;
+
+
+                Weeks 4-6 : &#34;Shipment Preparation&#34;
+                : &#34;Packer Coordination (Fumigation)&#34;
+                : &#34;Freight Forwarder Booking&#34;
+                : &#34;Documentation Compilation&#34;
+
+
+                Weeks 7-8 : &#34;Customs &amp; Port Operations&#34;
+                : &#34;Shipping Bill Filing&#34;
+                : &#34;Customs Examination&#34;
+                : &#34;Container Stuffing &amp; Sealing&#34;
+                : &#34;Vessel Loading &amp; B/L Issuance&#34;
+
+
+                Weeks 9-10 : &#34;Transit &amp; Delivery&#34;
+                : &#34;Vessel Tracking &amp; ETA Communication&#34;
+                : &#34;Destination Agent Coordination&#34;
+                : &#34;Import Clearance Process&#34;
+
+
+                Weeks 11-18 : &#34;Post-Shipment Formalities&#34;
+                : &#34;Document Dispatch to Buyer&#34;
+                : &#34;Payment Realization &amp; Forex&#34;
+                : &#34;Export Incentive Claims&#34;
+                : &#34;Performance Evaluation&#34;
+              </div>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-4 gap-6 mb-8">
+            <div class="bg-blue-50 rounded-lg p-6">
+              <h4 class="font-semibold text-blue-800 mb-4">Pre-Shipment Phase</h4>
+              <ul class="text-sm text-blue-600 space-y-2">
+                <li>• Miller selection &amp; contracting</li>
+                <li>• Quality agreement finalization</li>
+                <li>• Packaging material procurement</li>
+                <li>• Certification scheduling</li>
+                <li>• Forwarder relationship establishment</li>
+              </ul>
+              <div class="mt-4 p-2 bg-blue-100 rounded text-xs text-blue-800">
+                <strong>Timeline:</strong> Weeks 1-3
+              </div>
+            </div>
+
+
+            <div class="bg-green-50 rounded-lg p-6">
+              <h4 class="font-semibold text-green-800 mb-4">Shipment Preparation</h4>
+              <ul class="text-sm text-green-600 space-y-2">
+                <li>• Packer coordination</li>
+                <li>• Fumigation arrangement</li>
+                <li>• Vessel space booking</li>
+                <li>• Documentation compilation</li>
+                <li>• Buyer communication updates</li>
+              </ul>
+              <div class="mt-4 p-2 bg-green-100 rounded text-xs text-green-800">
+                <strong>Timeline:</strong> Weeks 4-6
+              </div>
+            </div>
+
+
+            <div class="bg-yellow-50 rounded-lg p-6">
+              <h4 class="font-semibold text-yellow-800 mb-4">Customs &amp; Port Operations</h4>
+              <ul class="text-sm text-yellow-600 space-y-2">
+                <li>• Shipping bill filing</li>
+                <li>• Customs examination coordination</li>
+                <li>• Container loading supervision</li>
+                <li>• B/L procurement</li>
+                <li>• Exception management</li>
+              </ul>
+              <div class="mt-4 p-2 bg-yellow-100 rounded text-xs text-yellow-800">
+                <strong>Timeline:</strong> Weeks 7-8
+              </div>
+            </div>
+
+
+            <div class="bg-purple-50 rounded-lg p-6">
+              <h4 class="font-semibold text-purple-800 mb-4">Transit &amp; Delivery</h4>
+              <ul class="text-sm text-purple-600 space-y-2">
+                <li>• Vessel tracking</li>
+                <li>• ETA communication</li>
+                <li>• Destination agent coordination</li>
+                <li>• Import clearance support</li>
+                <li>• Delivery confirmation</li>
+              </ul>
+              <div class="mt-4 p-2 bg-purple-100 rounded text-xs text-purple-800">
+                <strong>Timeline:</strong> Weeks 9-18
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Exception Management Workflow</h3>
+
+
+            <div class="grid md:grid-cols-3 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-red-800">Quality Issues</h4>
+                <div class="space-y-2 text-sm text-red-700">
+                  <div class="flex items-start"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i>Pre-shipment rejection</div>
+                  <div class="flex items-start"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i>Destination inspection failure</div>
+                  <div class="flex items-start"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i>Specification dispute</div>
+                </div>
+                <div class="mt-4 p-2 bg-red-100 rounded text-xs text-red-800">
+                  <strong>Response:</strong> Third-party inspection, reprocessing, price adjustment
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-orange-800">Documentation Errors</h4>
+                <div class="space-y-2 text-sm text-orange-700">
+                  <div class="flex items-start"><i class="fas fa-file-excel mt-1 mr-2"></i>L/C discrepancy</div>
+                  <div class="flex items-start"><i class="fas fa-file-excel mt-1 mr-2"></i>Shipping bill mismatch</div>
+                  <div class="flex items-start"><i class="fas fa-file-excel mt-1 mr-2"></i>Certificate expiry</div>
+                </div>
+                <div class="mt-4 p-2 bg-orange-100 rounded text-xs text-orange-800">
+                  <strong>Response:</strong> Amendment, waiver request, re-documentation
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-blue-800">Logistics Delays</h4>
+                <div class="space-y-2 text-sm text-blue-700">
+                  <div class="flex items-start"><i class="fas fa-clock mt-1 mr-2"></i>Vessel schedule changes</div>
+                  <div class="flex items-start"><i class="fas fa-clock mt-1 mr-2"></i>Port congestion</div>
+                  <div class="flex items-start"><i class="fas fa-clock mt-1 mr-2"></i>Customs clearance delay</div>
+                </div>
+                <div class="mt-4 p-2 bg-blue-100 rounded text-xs text-blue-800">
+                  <strong>Response:</strong> Alternative routing, buffer time, expedited processing
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Financial Planning -->
+        <section class="mb-16" id="financial">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">14. Financial Planning and Cost Estimates</h2>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Initial Setup Cost Breakdown</h3>
+
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse">
+                <thead>
+                  <tr class="bg-sage bg-opacity-20">
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Cost Category</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Items</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Amount (₹)</th>
+                    <th class="border border-warm-gray border-opacity-30 p-3 text-left font-semibold">Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">Registration &amp; Licensing</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">IEC, GST, APEDA, MSME, FSSAI</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">30,000</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">One-time costs</td>
+                  </tr>
+                  <tr class="bg-cream bg-opacity-50">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">Market Development</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Samples, B2B platform, trade fair</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">250,000</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">APEDA subsidy reduces costs</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">First Shipment</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">20-22MT Sona Masoori with 30% advance</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">900,000</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Reduced from ₹12L with advance</td>
+                  </tr>
+                  <tr class="bg-cream bg-opacity-50">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-medium">Operational Reserve</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Contingency, buffer, flexibility</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">320,000</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Enhanced for payment terms</td>
+                  </tr>
+                  <tr class="bg-sage bg-opacity-20">
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-semibold">TOTAL</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">Complete Initial Setup</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 font-bold text-xl">1,500,000</td>
+                    <td class="border border-warm-gray border-opacity-30 p-3 text-sm">₹15 Lakh Budget</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+
+          <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Conservative Scenario</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Annual Shipments:</span>
+                  <span class="font-medium">2 containers</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Revenue:</span>
+                  <span class="font-medium">₹45 lakh</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Net Margin:</span>
+                  <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs font-semibold">₹2.5 lakh</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Break-even:</span>
+                  <span class="text-xs">Year 2</span>
+                </div>
+              </div>
+              <div class="mt-4 p-2 bg-red-50 rounded text-xs text-red-800">
+                <strong>Assumptions:</strong> 2 shipments, 12% net margin, fixed costs recovery
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Moderate Scenario</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Annual Shipments:</span>
+                  <span class="font-medium">4 containers</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Revenue:</span>
+                  <span class="font-medium">₹95 lakh</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Net Margin:</span>
+                  <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-xs font-semibold">₹10 lakh</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Break-even:</span>
+                  <span class="text-xs">Year 1</span>
+                </div>
+              </div>
+              <div class="mt-4 p-2 bg-orange-50 rounded text-xs text-orange-800">
+                <strong>Assumptions:</strong> 4 shipments, 15% net margin, volume efficiency
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4">Target Scenario</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Annual Shipments:</span>
+                  <span class="font-medium">6 containers</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Revenue:</span>
+                  <span class="font-medium">₹1.7 crore</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Net Margin:</span>
+                  <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-semibold">₹28 lakh</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-warm-gray">Break-even:</span>
+                  <span class="text-xs">6-8 months</span>
+                </div>
+              </div>
+              <div class="mt-4 p-2 bg-green-50 rounded text-xs text-green-800">
+                <strong>Assumptions:</strong> 6 shipments, 18% net margin, established relationships
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6 text-indigo-800">Funding Sources and Credit Access</h3>
+
+
+            <div class="grid md:grid-cols-4 gap-6">
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold text-blue-800 mb-4">Pre-shipment Credit</h4>
+                <ul class="text-sm text-blue-600 space-y-2">
+                  <li>• Against confirmed order/L/C</li>
+                  <li>• ₹10-15 lakh potential</li>
+                  <li>• 7-9% effective rate</li>
+                  <li>• Order confirmation basis</li>
+                </ul>
+                <div class="mt-4 p-2 bg-blue-100 rounded text-xs text-blue-800">
+                  <strong>Source:</strong> Scheduled commercial banks
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold text-green-800 mb-4">Post-shipment Finance</h4>
+                <ul class="text-sm text-green-600 space-y-2">
+                  <li>• Bill discounting/factoring</li>
+                  <li>• ₹8-12 lakh potential</li>
+                  <li>• 1.5-2.5% monthly cost</li>
+                  <li>• Document presentation</li>
+                </ul>
+                <div class="mt-4 p-2 bg-green-100 rounded text-xs text-green-800">
+                  <strong>Source:</strong> Export factoring companies
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold text-purple-800 mb-4">CGTMSE Term Loan</h4>
+                <ul class="text-sm text-purple-600 space-y-2">
+                  <li>• Collateral-free up to ₹20 lakh</li>
+                  <li>• 10-14% + 0.75-1% fee</li>
+                  <li>• MSME Udyam required</li>
+                  <li>• 6-12 months operations</li>
+                </ul>
+                <div class="mt-4 p-2 bg-purple-100 rounded text-xs text-purple-800">
+                  <strong>Source:</strong> Participating banks
+                </div>
+              </div>
+
+
+              <div class="bg-white rounded-lg p-6">
+                <h4 class="font-semibold text-orange-800 mb-4">Family/Friends</h4>
+                <ul class="text-sm text-orange-600 space-y-2">
+                  <li>• Equity or convertible debt</li>
+                  <li>• Negotiated terms</li>
+                  <li>• Formal documentation</li>
+                  <li>• Foundation phase</li>
+                </ul>
+                <div class="mt-4 p-2 bg-orange-100 rounded text-xs text-orange-800">
+                  <strong>Requirement:</strong> Legal documentation essential
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- Resources Section -->
+        <section class="mb-16" id="resources">
+          <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">15. Learning Resources and Continuous Development</h2>
+
+
+          <div class="grid md:grid-cols-3 gap-8 mb-8">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4 text-blue-800">Government Training Programs</h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-blue-500 pl-4">
+                  <div class="font-medium text-sm">Export Management Training</div>
+                  <div class="text-xs text-warm-gray">FIEO - Documentation, finance, logistics</div>
+                  <div class="text-xs text-blue-600">₹5k-15k | 3-5 days</div>
+                </div>
+                <div class="border-l-4 border-green-500 pl-4">
+                  <div class="font-medium text-sm">Agricultural Exporter Capacity Building</div>
+                  <div class="text-xs text-warm-gray">APEDA - Quality standards, certification</div>
+                  <div class="text-xs text-green-600">Free/subsidized | 2-3 days</div>
+                </div>
+                <div class="border-l-4 border-purple-500 pl-4">
+                  <div class="font-medium text-sm">Entrepreneurship Development</div>
+                  <div class="text-xs text-warm-gray">MSME-DI - Business planning, operations</div>
+                  <div class="text-xs text-purple-600">Free/nominal | 1-2 weeks</div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4 text-green-800">Online Learning Platforms</h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-blue-500 pl-4">
+                  <div class="font-medium text-sm">Import Export Federation</div>
+                  <div class="text-xs text-warm-gray">Practical templates, documentation</div>
+                  <div class="text-xs text-blue-600">₹10k-25k/year | Membership</div>
+                </div>
+                <div class="border-l-4 border-green-500 pl-4">
+                  <div class="font-medium text-sm">Coursera/edX</div>
+                  <div class="text-xs text-warm-gray">International trade theory, case studies</div>
+                  <div class="text-xs text-green-600">Free audit | ₹3k-10k cert</div>
+                </div>
+                <div class="border-l-4 border-red-500 pl-4">
+                  <div class="font-medium text-sm">YouTube Channels</div>
+                  <div class="text-xs text-warm-gray">Documentation walkthroughs</div>
+                  <div class="text-xs text-red-600">Free | Quality varies</div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+              <h3 class="font-serif text-lg font-semibold mb-4 text-purple-800">Industry Networks</h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-blue-500 pl-4">
+                  <div class="font-medium text-sm">Local Exporter Associations</div>
+                  <div class="text-xs text-warm-gray">Chamber of commerce networks</div>
+                  <div class="text-xs text-blue-600">Peer learning, advocacy</div>
+                </div>
+                <div class="border-l-4 border-green-500 pl-4">
+                  <div class="font-medium text-sm">Training Program Alumni</div>
+                  <div class="text-xs text-warm-gray">Social media groups, reunions</div>
+                  <div class="text-xs text-green-600">Knowledge exchange, partnerships</div>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <div class="font-medium text-sm">Government Helplines</div>
+                  <div class="text-xs text-warm-gray">DGFT, APEDA, ECGC support</div>
+                  <div class="text-xs text-orange-600">Authoritative guidance</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl shadow-lg p-8">
+            <h3 class="font-serif text-xl font-semibold mb-6">Essential Information Resources</h3>
+
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold mb-4 text-blue-800">Official Government Sources</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">DGFT Website</div>
+                      <div class="text-xs text-warm-gray">Policy notifications, procedure manuals</div>
+                      <div class="text-xs text-blue-600">dgft.gov.in</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">APEDA Portal</div>
+                      <div class="text-xs text-warm-gray">Market intelligence, schemes</div>
+                      <div class="text-xs text-blue-600">apeda.gov.in</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-blue-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">Export-Import Data Bank</div>
+                      <div class="text-xs text-warm-gray">Trade statistics, market analysis</div>
+                      <div class="text-xs text-blue-600">commerce.gov.in</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div>
+                <h4 class="font-semibold mb-4 text-green-800">International Standards</h4>
+                <div class="space-y-3">
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">Saudi SFDA</div>
+                      <div class="text-xs text-warm-gray">Food safety regulations</div>
+                      <div class="text-xs text-green-600">sfda.gov.sa</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">SABER Platform</div>
+                      <div class="text-xs text-warm-gray">Product conformity system</div>
+                      <div class="text-xs text-green-600">saber.sa</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <i class="fas fa-globe text-green-600 mt-1"></i>
+                    <div>
+                      <div class="font-medium text-sm">Codex Alimentarius</div>
+                      <div class="text-xs text-warm-gray">International food standards</div>
+                      <div class="text-xs text-green-600">fao.org/codex</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="mt-8 bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg">
+              <div class="flex items-start">
+                <i class="fas fa-lightbulb text-amber-400 mt-1 mr-3"></i>
+                <div>
+                  <h4 class="font-semibold text-amber-800">Continuous Learning Recommendation</h4>
+                  <p class="text-amber-700 text-sm">Subscribe to government notification systems, join exporter forums, and maintain regular contact with trade promotion councils for policy updates and market intelligence.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- Conclusion -->
+        <section class="py-16 px-4 sm:px-8 bg-gradient-to-br from-sage to-cream">
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif text-3xl font-bold text-charcoal mb-8">Your Export Journey Begins Here</h2>
+            <div class="w-24 h-0.5 bg-accent mx-auto mb-8"></div>
+
+
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+              <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-rocket text-blue-600 text-xl"></i>
+                  </div>
+                  <h3 class="font-semibold text-lg mb-2">Start Small</h3>
+                  <p class="text-sm text-warm-gray">Begin with non-Basmati varieties, focus on operational excellence, and build buyer trust gradually.</p>
+                </div>
+
+
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-shield-alt text-green-600 text-xl"></i>
+                  </div>
+                  <h3 class="font-semibold text-lg mb-2">Manage Risk</h3>
+                  <p class="text-sm text-warm-gray">Secure payment terms, maintain quality consistency, and build contingency reserves for sustainable operations.</p>
+                </div>
+
+
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-chart-line text-purple-600 text-xl"></i>
+                  </div>
+                  <h3 class="font-semibold text-lg mb-2">Scale Smartly</h3>
+                  <p class="text-sm text-warm-gray">Expand product range, increase shipment frequency, and diversify markets after establishing operational competence.</p>
+                </div>
+              </div>
+
+
+              <div class="bg-amber-50 border border-amber-200 rounded-lg p-6">
+                <h3 class="font-semibold text-lg text-amber-800 mb-4">Final Success Metrics Timeline</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                  <div class="text-center">
+                    <div class="text-2xl font-bold text-amber-600 mb-1">3-6 Months</div>
+                    <div class="text-sm text-warm-gray">First Shipment</div>
+                    <div class="text-xs text-warm-gray">Legal setup, market entry, operational testing</div>
+                  </div>
+                  <div class="text-center">
+                    <div class="text-2xl font-bold text-amber-600 mb-1">12-18 Months</div>
+                    <div class="text-sm text-warm-gray">Break-even Achieved</div>
+                    <div class="text-xs text-warm-gray">Fixed costs recovered, sustainable operations</div>
+                  </div>
+                  <div class="text-center">
+                    <div class="text-2xl font-bold text-amber-600 mb-1">24-36 Months</div>
+                    <div class="text-sm text-warm-gray">Profitability Established</div>
+                    <div class="text-xs text-warm-gray">Consistent margins, market expansion</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="text-charcoal">
+              <p class="text-lg leading-relaxed mb-6">
+                Starting a rice export business from India to Saudi Arabia represents an exciting opportunity for young entrepreneurs.
+                With systematic execution, disciplined financial management, and continuous learning from industry experiences,
+                success is achievable within the ₹15 lakh budget constraint.
+              </p>
+
+
+              <div class="grid md:grid-cols-2 gap-8 text-left mb-8">
+                <div>
+                  <h4 class="font-semibold text-lg mb-3 text-charcoal">Critical Success Factors</h4>
+                  <ul class="space-y-2 text-sm text-warm-gray">
+                    <li class="flex items-start"><i class="fas fa-check-circle text-sage mt-1 mr-2"></i>Relentless focus on quality consistency</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-sage mt-1 mr-2"></i>Professional documentation and communication</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-sage mt-1 mr-2"></i>Systematic risk management approach</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-sage mt-1 mr-2"></i>Continuous learning and adaptation</li>
+                  </ul>
+                </div>
+
+
+                <div>
+                  <h4 class="font-semibold text-lg mb-3 text-charcoal">Common Pitfalls to Avoid</h4>
+                  <ul class="space-y-2 text-sm text-warm-gray">
+                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 mt-1 mr-2"></i>Rushing into Basmati without experience</li>
+                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 mt-1 mr-2"></i>Compromising on payment security</li>
+                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 mt-1 mr-2"></i>Neglecting documentation accuracy</li>
+                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 mt-1 mr-2"></i>Underestimating working capital needs</li>
+                  </ul>
+                </div>
+              </div>
+
+
+              <div class="inline-flex items-center px-6 py-3 bg-accent bg-opacity-20 text-accent rounded-full font-semibold">
+                <i class="fas fa-seedling mr-2"></i>
+                Your journey from young founders to successful exporters begins with the first step
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+      </div>
+
+
+      <!-- Footer -->
+      <footer class="bg-charcoal text-white py-8 px-4 sm:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="mb-6">
+            <h3 class="font-serif text-xl font-semibold mb-2">Ready to Start Your Export Journey?</h3>
+            <p class="text-warm-gray text-sm">This comprehensive guide provides the foundation for success in rice export from India to Saudi Arabia.</p>
+          </div>
+
+
+          <div class="grid md:grid-cols-3 gap-6 mb-8 text-sm">
+            <div>
+              <h4 class="font-semibold mb-2">Legal Setup</h4>
+              <ul class="text-warm-gray space-y-1">
+                <li>IEC Registration</li>
+                <li>GST Compliance</li>
+                <li>APEDA Certification</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold mb-2">Market Entry</h4>
+              <ul class="text-warm-gray space-y-1">
+                <li>Buyer Identification</li>
+                <li>Quality Standards</li>
+                <li>Documentation</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold mb-2">Operations</h4>
+              <ul class="text-warm-gray space-y-1">
+                <li>Logistics Management</li>
+                <li>Payment Security</li>
+                <li>Quality Control</li>
+              </ul>
+            </div>
+          </div>
+
+
+          <div class="border-t border-warm-gray border-opacity-30 pt-6">
+            <p class="text-warm-gray text-xs">
+              2025 Young Founders Export Guide. This educational content is for informational purposes only.
+              Always consult with qualified professionals for legal and financial advice.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+
+    <script>
+        // Initialize Mermaid with custom configuration
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#F7F3E9',
+                primaryTextColor: '#2D2D2D',
+                primaryBorderColor: '#9CAF88',
+                lineColor: '#9CAF88',
+                secondaryColor: '#E8F4FD',
+                tertiaryColor: '#FEF3C7',
+                background: '#FFFFFF',
+                mainBkg: '#F7F3E9',
+                secondBkg: '#E8F4FD',
+                tertiaryBkg: '#FEF3C7',
+                // Enhanced contrast colors for different node types
+                cScale0: '#F7F3E9',
+                cScale1: '#E8F4FD', 
+                cScale2: '#FEF3C7',
+                cScale3: '#F0FDF4',
+                cScale4: '#FEF2F2',
+                cScale5: '#EDE9FE',
+                // Text colors for better contrast
+                cScaleLabel0: '#2D2D2D',
+                cScaleLabel1: '#1E3A8A',
+                cScaleLabel2: '#92400E',
+                cScaleLabel3: '#166534',
+                cScaleLabel4: '#991B1B',
+                cScaleLabel5: '#5B21B6'
+            },
+            flowchart: {
+                useMaxWidth: false,
+                htmlLabels: true,
+                curve: 'basis',
+                padding: 20,
+                nodeSpacing: 50,
+                rankSpacing: 80,
+                diagramPadding: 20
+            },
+            timeline: {
+                useMaxWidth: false,
+                padding: 20,
+                diagramMarginX: 50,
+                diagramMarginY: 20
+            },
+            fontSize: 14,
+            fontFamily: 'Inter, sans-serif'
+        });
+
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+
+            // 触摸相关状态
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+
+            // 获取两点之间的距离
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+
+            // Touch Events - 触摸事件处理
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+
+                if (e.touches.length === 1) {
+                // 单指拖动
+                isPinching = false;
+                isDragging = true;
+
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+
+                } else if (e.touches.length === 2) {
+                // 双指缩放
+                isPinching = true;
+                isDragging = false;
+
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+
+                e.preventDefault();
+            }, { passive: false });
+
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // 单指拖动
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // 双指缩放
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+
+                e.preventDefault();
+            }, { passive: false });
+
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // 重置状态
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+
+                // 延迟重置isTouch，避免鼠标事件立即触发
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // 从双指变为单指，切换为拖动模式
+                isPinching = false;
+                isDragging = true;
+
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+
+                updateTransform();
+            });
+
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+
+                updateTransform();
+            });
+
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+
+                updateTransform();
+                }
+            });
+
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+
+        // Initialize after mermaid renders
+        setTimeout(initializeMermaidControls, 1000);
+
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const sidebar = document.querySelector('.toc-sidebar');
+            sidebar.classList.toggle('open');
+        }
+
+
+        function closeMobileMenu() {
+            const sidebar = document.querySelector('.toc-sidebar');
+            sidebar.classList.remove('open');
+        }
+
+
+        // Add mobile menu button for small screens
+        if (window.innerWidth <= 1024) {
+            const menuButton = document.createElement('button');
+            menuButton.innerHTML = '<i class="fas fa-bars"></i>';
+            menuButton.className = 'fixed top-4 left-4 z-50 bg-white p-3 rounded-lg shadow-lg md:hidden';
+            menuButton.onclick = toggleMobileMenu;
+            document.body.appendChild(menuButton);
+
+
+            // Add event listeners to close menu when clicking outside
+            document.addEventListener('click', function(event) {
+                const sidebar = document.querySelector('.toc-sidebar');
+                const menuButton = document.querySelector('button[onclick="toggleMobileMenu()"]');
+                
+                // Check if click is outside sidebar and menu button
+                if (sidebar.classList.contains('open') && 
+                    !sidebar.contains(event.target) && 
+                    event.target !== menuButton && 
+                    !menuButton.contains(event.target)) {
+                    closeMobileMenu();
+                }
+            });
+
+
+            // Prevent clicks inside sidebar from closing menu
+            const sidebar = document.querySelector('.toc-sidebar');
+            if (sidebar) {
+                sidebar.addEventListener('click', function(event) {
+                    event.stopPropagation();
+                });
+            }
+        }
+
+
+        // Highlight current section in TOC
+        function updateTOC() {
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinks = document.querySelectorAll('.toc-sidebar a[href^="#"]');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= 100 && rect.bottom >= 100) {
+                    currentSection = section.id;
+                }
+            });
+            
+            tocLinks.forEach(link => {
+                link.classList.remove('bg-sage', 'bg-opacity-20', 'font-semibold');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('bg-sage', 'bg-opacity-20', 'font-semibold');
+                }
+            });
+        }
+
+
+        // Update TOC on scroll
+        window.addEventListener('scroll', updateTOC);
+        updateTOC(); // Initial call
+    </script>
+
+
+  
+
+
+</body></html>
